@@ -1,3 +1,152 @@
+base-files (3.1.2) unstable; urgency=low
+
+  * Changed example line in default /root/.bashrc from eval `dircolors` to
+    eval "`dircolors`" as the old form may be dangerous (Closes: #285836).
+    Thanks a lot to Paul Eggert for the report.
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 15 Dec 2004 23:51:58 +0100
+
+base-files (3.1.1) unstable; urgency=low
+
+  * The file /etc/profile is not a conffile anymore. Instead, it is created
+    by postinst in the very first base-files install, made by debootstrap.
+  * Accordingly, removed bash from Replaces field.
+
+ -- Santiago Vila <sanvila@debian.org>  Tue, 14 Dec 2004 19:06:00 +0100
+
+base-files (3.1.0) unstable; urgency=low
+
+  * Moved PATH definition for root from the default /root/.profile to the
+    default /etc/profile, by popular demand (Closes: #278865).
+  * The file /etc/inputrc is now created by postinst in the first install.
+    Removed libreadline incarnations from Replaces field accordingly.
+    This file will probably be managed by libreadline-common some day.
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 10 Nov 2004 17:32:00 +0100
+
+base-files (3.1) unstable; urgency=high
+
+  * Changed issue, issue.net and debian_version to read "3.1".
+
+ -- Santiago Vila <sanvila@debian.org>  Mon, 26 Jul 2004 20:25:32 +0200
+
+base-files (3.0.16) unstable; urgency=low
+
+  * Changed -a to && in postinst (Closes #254781).
+  * Updated copyright year.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 19 Jun 2004 17:41:54 +0200
+
+base-files (3.0.15) unstable; urgency=low
+
+  * FAQ: Documented the fact that some FHS "mandatory" directories are
+    only created in the initial install (Closes: #242192).
+  * Do not create /cdrom and /floppy anymore (Closes: #245188).
+  * Use "ln -sf" to create /usr/local/man symlink (Closes: #245687).
+
+ -- Santiago Vila <sanvila@debian.org>  Mon, 26 Apr 2004 19:44:44 +0200
+
+base-files (3.0.14) unstable; urgency=low
+
+  * Added /var/log/btmp, following /etc/login.defs (Closes: #239587).
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 24 Mar 2004 13:40:46 +0100
+
+base-files (3.0.13) unstable; urgency=low
+
+  * Added /srv, /media and /usr/local/share/man (Closes: #230909).
+  * Added /usr/local/man as a symlink to /usr/local/share/man,
+    since FHS says both directories should be "synonymous".
+  * I'm not populating /media because subdirectories are optional.
+    They only must exist "if the corresponding subsystem is installed".
+    Detecting such things is not really base-files business. I would
+    expect debian-installer to create those subdirectories instead.
+  * /cdrom and /floppy will still be created in the first install until
+    debian-installer and/or apt stop using them for new installs.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 21 Feb 2004 17:47:34 +0100
+
+base-files (3.0.12) unstable; urgency=low
+
+  * Made issue and issue.net generated files, to prevent a double "GNU/"
+    prefix on GNU/K*BSD systems (Closes: #217383).
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 26 Oct 2003 21:38:44 +0100
+
+base-files (3.0.11) unstable; urgency=low
+
+  * Updated /etc/inputrc (from readline maintainer). Closes: #213666.
+
+ -- Santiago Vila <sanvila@debian.org>  Thu,  2 Oct 2003 16:42:58 +0200
+
+base-files (3.0.10) unstable; urgency=low
+
+  * Use `:' for chown, not `.' (Closes: #204860).
+
+ -- Santiago Vila <sanvila@debian.org>  Mon, 11 Aug 2003 00:42:22 +0200
+
+base-files (3.0.9) unstable; urgency=low
+
+  * Prevent OSNAME from having the GNU/ prefix twice (Closes: #200741).
+  * Updated LGPL-2.1 from ftp.gnu.org. Instead of form feeds, the old
+    version was using `^' followed by `L' (Closes: #201867).
+
+ -- Santiago Vila <sanvila@debian.org>  Mon, 21 Jul 2003 19:25:12 +0200
+
+base-files (3.0.8) unstable; urgency=low
+
+  * Fixed the way /etc/motd is updated so that it still works when md5sum
+    prints a `-' after the md5sum value (Closes: #180920).
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 15 Feb 2003 14:30:04 +0100
+
+base-files (3.0.7) unstable; urgency=low
+
+  * Added "Why isn't license `foo' included in common-licenses?" to the FAQ.
+    Thanks to Colin Watson for the suggestion.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 18 Jan 2003 20:32:16 +0100
+
+base-files (3.0.6) unstable; urgency=low
+
+  * Changed /etc/profile so that PS1 isn't set for non-interactive shells.
+    This should make the usual way of testing for interactive shells
+    (checking for PS1) to always work (Closes: #164846).
+  * Changed /etc/motd to better reflect the truth about Debian: s/Most of//
+    and s/freely redistributable/free software/ (Closes: #169543).
+
+ -- Santiago Vila <sanvila@debian.org>  Tue, 19 Nov 2002 22:06:12 +0100
+
+base-files (3.0.5) unstable; urgency=low
+
+  * Added a small FAQ. The current topics are:
+  - Why Debian does not have a profile.d directory?
+  - I upgraded to testing, why /etc/issue does not read "testing"?
+  * Standards-Version: 3.5.7 (do not create or remove doc symlinks).
+    Note: In theory, packages still creating doc symlinks are allowed
+    to blindly assume /usr/doc exists, so /usr/doc will still be part of
+    base-files for some time.
+  * Removed prerm, since it's not required anymore.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 12 Oct 2002 15:21:52 +0200
+
+base-files (3.0.4) unstable; urgency=low
+
+  * /etc/profile does no longer export PS1. This should prevent
+    strange prompts to be shown when switching from bash to a shell which
+    does not understand bash escapes (Closes: #141193).
+  * Set distribution to "testing/unstable".
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 17 Jul 2002 16:01:02 +0200
+
+base-files (3.0.3) unstable; urgency=low
+
+  * Fixed wrong group ownerships under GNU/Hurd. This may also happen under
+    Linux when using the `bsdgroups' mount option, but even in this case
+    it will not happen if the package is built using fakeroot.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 27 Apr 2002 14:18:44 +0200
+
 base-files (3.0.2) unstable; urgency=medium
 
   * Made /usr/share/doc/base-files/remove-base more robust (Closes: #132969).
@@ -555,7 +704,3 @@ base-files (1.2.0-1) unstable; urgency=low
     /etc/passwd and /etc/group are installed by the "base-passwd" package.
 
  -- Bruce Perens <bruce@pixar.com>  Thu, 14 Nov 1996 21:02:09 -0800
-
-Local variables:
-mode: debian-changelog
-End:
