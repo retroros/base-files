@@ -3,3 +3,5 @@
 /etc/issue.net
 /etc/motd
 /etc/nsswitch.conf
+/etc/profile
+/etc/inputrc

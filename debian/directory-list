@@ -1,13 +1,10 @@
 bin
 boot
-cdrom
 dev
 etc
 etc/default
 etc/skel
-floppy
 home
-initrd
 lib
 mnt
 proc
@@ -16,7 +13,6 @@ sbin
 tmp
 usr
 usr/bin
-usr/dict
 usr/doc
 usr/doc/copyright
 usr/games
@@ -28,10 +24,13 @@ usr/sbin
 usr/share
 usr/share/common-licenses
 usr/share/dict
+usr/share/info
+usr/share/man
 usr/share/misc
 usr/src
 var
 var/backups
+var/cache
 var/lib
 var/lib/dpkg
 var/local
@@ -39,5 +38,6 @@ var/lock
 var/log
 var/run
 var/spool
-var/spool/mail
+var/state
+var/state/misc
 var/tmp

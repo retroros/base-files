@@ -6,7 +6,11 @@ and Bruce Perens <bruce@pixar.com>.
 This package was first put together by Bruce Perens <Bruce@Pixar.com>,
 from his own sources.
 
-Copyright (C) 1995-1998 Software in the Public Interest.
+The GNU Public Licenses in /usr/share/common-licenses were taken from
+ftp.gnu.org and are copyrighted by the Free Software Foundation, Inc.
+
+
+Copyright (C) 1995-2000 Software in the Public Interest.
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -19,4 +23,4 @@ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
 GNU General Public License for more details.
 
 On Debian GNU/Linux systems, the complete text of the GNU General
-Public License can be found in `/usr/doc/copyright/GPL'.
+Public License can be found in `/usr/share/common-licenses/GPL'.

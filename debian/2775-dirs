@@ -1,8 +1,4 @@
-usr/src
-var/log
-var/local
-var/spool/mail
-floppy
 boot
 home
-cdrom
+usr/src
+var/local
