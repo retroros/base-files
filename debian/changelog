@@ -1,3 +1,96 @@
+base-files (2.0) frozen unstable; urgency=medium
+
+  * Removed the "frozen" word from /etc/debian_version.
+  * Removed the use of the ROOT variable in preinst and postinst for two
+    reasons: a) It is no longer needed, since the base system is built
+    by using dpkg's --root=dir option, which works in a chrooted environment;
+    and b) Unexpected results would be obtained if user root had actually
+    defined a variable named ROOT.
+
+ -- Santiago Vila <sanvila@ctv.es>  Sun, 24 May 1998 13:33:25 +0200
+
+base-files (1.9) frozen unstable; urgency=low
+
+  * Default prompt for root is now '\h:\w\$ '.
+  * issue and issue.net: Removed the "frozen" word.
+  * Added a README explaining the /usr/spool symlink removal.
+  * nsswitch.conf: Use "compat" instead of "db files" for passwd, group
+    and shadow (Bug #10896).
+
+ -- Santiago Vila <sanvila@ctv.es>  Sun, 26 Apr 1998 14:18:43 +0200
+
+base-files (1.8) unstable; urgency=low
+
+  * Added /usr/share/misc.
+  * Removed /var/local/usr.
+  * Distribution set to "frozen".
+  * Moved root's default dotfiles to /usr/share/base-files.
+
+ -- Santiago Vila <sanvila@ctv.es>  Sun, 15 Mar 1998 13:05:54 +0100
+
+base-files (1.7) unstable; urgency=low
+
+  * Added "Depends: awk", so that awk is a "virtual essential package".
+  * /root/.bash_profile and /root/.bashrc are not `conffiles' anymore.
+    Instead, they are created from /root/.bash_profile.dpkg-dist and
+    /root/.bashrc.dpkg-dist if they do not exist.
+  * Default /root/.bash_profile sources /root/.bashrc.
+  * PS1 and umask are now set only once in default /root/.bashrc.
+  * Replaced /usr/bin/X11 by /usr/X11R6/bin in root's PATH.
+  * Manpage hierarchy is no longer created under /usr/local/man.
+  * Added a small comment in /etc/nsswitch.conf saying where
+    to find documentation about this file (libc6-doc package).
+  * Added some aliases for colorized `ls' commented out in .bashrc, so
+    that the user will simply have to uncomment them.
+
+ -- Santiago Vila <sanvila@ctv.es>  Mon, 23 Feb 1998 18:42:28 +0100
+
+base-files (1.6.1) unstable; urgency=low
+
+  * Removed "Depends: awk". It has not been discussed yet.
+
+ -- Santiago Vila <sanvila@ctv.es>  Sat, 14 Feb 1998 19:16:29 +0100
+
+base-files (1.6) unstable; urgency=low
+
+  * Default prompt for root is now PS1='\u@\h:\w\$ ', which may not
+    please everybody and/or generate a flame war, but at least is better
+    than nothing (previosuly it was PS1='\h\$ ').
+  * Added two blank lines to /etc/motd to keep Copyright notice from being
+    overwritten by /etc/init.d/bootmisc.sh.
+  * Removed compatibility symlinks /usr/spool, /usr/tmp, /usr/adm
+    and /var/adm. Now is when we have to see if something breaks.
+  * Removed /usr/lib/locale. Added /usr/share and /usr/include.
+  * Removed the /bin/edit script.
+
+ -- Santiago Vila <sanvila@ctv.es>  Sat,  7 Feb 1998 13:30:46 +0100
+
+base-files (1.5) unstable; urgency=medium
+
+  * Removed "dns" from the "networks:" line in /etc/nsswitch.conf.
+
+ -- Santiago Vila <sanvila@ctv.es>  Tue,  3 Feb 1998 21:32:52 +0100
+
+base-files (1.4) unstable; urgency=medium
+
+  * Uncompressed copyright files.
+  * debian/rules: package does no longer need to be built by root.
+    Changed `prototype' directory by an install -d `cat directories`,
+    and then set special permissions and ownerships directly.
+  * Added "Depends: awk", so that awk is a "virtual essential package".
+  * Updated GPL and LGPL. FSF's address changed some time ago to:
+    59 Temple Place, Suite 330, Boston, MA  02111-1307  USA.
+  * /bin/edit is now #!/bin/sh.
+  * /etc/debian_version, /etc/issue and /etc/issue.net now read
+    "2.0 (unstable)" instead of "1.3".
+  * /etc/issue now reads "GNU/Linux" (not "GNU Linux").
+  * Updated copyright year for /etc/motd.
+  * Added an extended description.
+  * Removed debstd dependency.
+  * New maintainer.
+
+ -- Santiago Vila <sanvila@ctv.es>  Mon,  2 Feb 1998 21:46:29 +0100
+
 base-files (1.3.5) frozen unstable; urgency=low
 
   * Synchronization release to make sure my latest version is in 1.3 .
@@ -15,14 +108,14 @@ base-files (1.3.4) frozen unstable; urgency=low
 
 base-files (1.3.3) frozen unstable; urgency=low
 
-  * Add "frozen" to the distribution. 
+  * Add "frozen" to the distribution.
 
  -- Bruce Perens <bruce@pixar.com>  Fri, 18 Apr 1997 22:46:18 -0700
 
 base-files (1.3.2) unstable; urgency=low
 
   * Remove /etc/issue.net -> /etc/issue symlink in the preinst if it
-    exists. 
+    exists.
 
  -- Bruce Perens <bruce@pixar.com>  Fri, 18 Apr 1997 15:22:06 -0700
 

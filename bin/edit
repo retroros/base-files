@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 no_exit_on_failed_exec=
 exec ${VISUAL:-${EDITOR:-ae}} "$@"
 exec vi "$@"

@@ -1,30 +1,41 @@
-#!	/bin/sh
+#!/bin/sh
 
-if [ ! -f $ROOT/var/run/utmp ]; then
-	echo -n>$ROOT/var/run/utmp
+install_from_default() {
+  if [ ! -f $2 ]; then
+    echo "Installing $2 from $1 ..."
+    cp -p $1 $2
+  fi
+}
+
+install_from_default /usr/share/base-files/dot.bash_profile /root/.bash_profile
+install_from_default /usr/share/base-files/dot.bashrc       /root/.bashrc
+
+if [ ! -f /var/run/utmp ]; then
+	echo -n>/var/run/utmp
 fi
-if [ ! -f $ROOT/var/log/wtmp ]; then
-	echo -n>$ROOT/var/log/wtmp
+if [ ! -f /var/log/wtmp ]; then
+	echo -n>/var/log/wtmp
 fi
-if [ ! -d $ROOT/usr/local ]; then
-	mkdir -m 755 -p $ROOT/usr/local/{bin,man,lib,include,sbin}
-	mkdir -m 755 -p $ROOT/usr/local/man/man{1,2,3,4,5,6,7,8,l,n,p}
+chown root.root /var/run/utmp /var/log/wtmp
+chmod 644 /var/run/utmp /var/log/wtmp
+
+if [ ! -d /usr/local ]; then
+	mkdir -m 755 -p /usr/local
+	cd /usr/local && mkdir -m 755 -p bin man lib include sbin
 fi
 
-chown root.root $ROOT/var/run/utmp $ROOT/var/log/wtmp
-chmod 644 $ROOT/var/run/utmp $ROOT/var/log/wtmp
-if [ ! -d $ROOT/var/lib/dpkg ]; then
-	mkdir -m 755 -p $ROOT/var/lib/dpkg
-	chown root.root $ROOT/var/lib/dpkg
+if [ ! -d /var/lib/dpkg ]; then
+	mkdir -m 755 -p /var/lib/dpkg
+	chown root.root /var/lib/dpkg
 fi
-if [ ! -f $ROOT/var/lib/dpkg/status ]; then
-	echo > $ROOT/var/lib/dpkg/status
-	chmod 644 $ROOT/var/lib/dpkg/status
-	chown root.root $ROOT/var/lib/dpkg/status
+if [ ! -f /var/lib/dpkg/status ]; then
+	echo > /var/lib/dpkg/status
+	chmod 644 /var/lib/dpkg/status
+	chown root.root /var/lib/dpkg/status
 fi
 
-if [ ! -f $ROOT/usr/info/dir ]; then
-	cat >$ROOT/usr/info/dir << EOF
+if [ ! -f /usr/info/dir ]; then
+	cat >/usr/info/dir << EOF
 -*- Text -*-
 This is the file .../info/dir, which contains the topmost node of
 the Info hierarchy.  The first time you invoke Info you start off
@@ -47,7 +58,7 @@ In Debian Linux, Info \`dir' entries are added with the command
 General Commands
 
 EOF
-	chmod 644 $ROOT/usr/info/dir
-	chown root.root $ROOT/usr/info/dir
+	chmod 644 /usr/info/dir
+	chown root.root /usr/info/dir
 fi
 exit 0
