@@ -1,3 +1,145 @@
+base-files (3.0.2) unstable; urgency=medium
+
+  * Made /usr/share/doc/base-files/remove-base more robust (Closes: #132969).
+
+ -- Santiago Vila <sanvila@debian.org>  Fri,  8 Feb 2002 16:36:54 +0100
+
+base-files (3.0.1) unstable; urgency=medium
+
+  * Modified postinst to use awk only on upgrades, not in the first install.
+    This should help debootstrap (Closes: #130056, #130087).
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 20 Jan 2002 14:52:34 +0100
+
+base-files (3.0.0) unstable; urgency=medium
+
+  * Restored /usr/doc since it's still required by the system according
+    to the doc transition plan.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 19 Jan 2002 13:18:12 +0100
+
+base-files (3.0) unstable; urgency=medium
+
+  * Changed issue, issue.net and debian_version to read "3.0".
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 28 Nov 2001 11:22:42 +0100
+
+base-files (2.2.15) unstable; urgency=low
+
+  * Removed /usr/doc.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 24 Nov 2001 13:23:32 +0100
+
+base-files (2.2.14) unstable; urgency=low
+
+  * Created /opt, /etc/opt and /var/opt in the first install.
+    They are mentioned in FHS 2.1 and required in FHS 2.2 (Closes: #118505).
+  * The copyright file now refers to GNU/Linux or GNU/Hurd as appropriate.
+  * Updated README.base and postinst to refer to /usr/share/doc.
+  * Updated default /etc/adjtime to current millenium.
+
+ -- Santiago Vila <sanvila@debian.org>  Fri,  9 Nov 2001 17:02:50 +0100
+
+base-files (2.2.13) unstable; urgency=low
+
+  * GPL is now a symlink to GPL-2, which is the real file.
+
+ -- Santiago Vila <sanvila@debian.org>  Sun,  2 Sep 2001 13:26:34 +0200
+
+base-files (2.2.12) unstable; urgency=low
+
+  * s/info readline/info rluserman/ in /etc/inputrc (Closes: #109110).
+  * Updated LGPL-2.1 from ftp.gnu.org to fix line breaks (Closes: #109319).
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 22 Aug 2001 17:29:10 +0200
+
+base-files (2.2.11) unstable; urgency=low
+
+  * In the first install, populate /usr/local even if it exists.
+    Allows /usr/local to be mounted in a separate partition during the
+    install process (Closes: #107662).
+
+ -- Santiago Vila <sanvila@debian.org>  Sat,  4 Aug 2001 19:09:16 +0200
+
+base-files (2.2.10) unstable; urgency=low
+
+  * Removed /var/state and /var/state/misc, added /usr/local/games.
+    Reported by Sebastian Riedel.
+  * Made /boot mode 755 and owned by root group, since no part of the system
+    seems to require special permissions here (Closes: #102080).
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 27 Jun 2001 19:45:46 +0200
+
+base-files (2.2.9) unstable; urgency=medium
+
+  * Creates /etc/motd in the initial install (now made by debootstrap).
+    Forgot to do this in 2.2.7. Reported by Matt Kraai (Closes: #101342).
+
+ -- Santiago Vila <sanvila@debian.org>  Tue, 19 Jun 2001 14:38:33 +0200
+
+base-files (2.2.8) unstable; urgency=low
+
+  * Made /etc/debian_version a `conffile' (Closes: #81249). To prevent
+    unneeded dpkg prompting, this file is overwritten in the preinst
+    if upgrading from a base-files release previous to 2.2.6
+    (thanks to Joey Hess for suggesting this solution).
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 17 Mar 2001 19:33:22 +0100
+
+base-files (2.2.7) unstable; urgency=low
+
+  * The file /etc/motd is no longer a conffile. Instead, it will be updated
+    if its md5sum (minus its first two lines) matches the one in a list of
+    md5sums of previous Debian releases. This will reduce dpkg prompting
+    on upgrades (Closes: #71083).
+
+ -- Santiago Vila <sanvila@debian.org>  Mon, 12 Mar 2001 20:23:06 +0100
+
+base-files (2.2.6) unstable; urgency=medium
+
+  * Use "testing/unstable" instead of "2.2" for the distribution number.
+    It seems everybody prefers to see something else other than "2.2".
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 31 Dec 2000 11:41:55 +0100
+
+base-files (2.2.5) unstable; urgency=low
+
+  * Modified debian_version, issue and issue.net in /etc so that they
+    read "2.2" again, since this is the last Debian *stable* release so far.
+    Since packages in `unstable' are now automatically moved to `testing',
+    a codename in /etc/debian_version will never be "right" for everybody, so
+    the only sensible thing to do here is to wait until a new release number
+    has been officially decided (Closes: #80784).
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 30 Dec 2000 20:40:05 +0100
+
+base-files (2.2.4) unstable; urgency=low
+
+  * Restored LGPL -> LGPL-2.1 symlink, which was mistakenly removed
+    in base-files_2.2.1 (Bug #75949).
+
+ -- Santiago Vila <sanvila@debian.org>  Tue,  7 Nov 2000 11:21:54 +0100
+
+base-files (2.2.3) unstable; urgency=low
+
+  * Added /var/lib/misc, since it's required by FHS (Closes: Bug #74317).
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 11 Oct 2000 20:09:48 +0200
+
+base-files (2.2.2) unstable; urgency=low
+
+  * Reduced verbosity, as suggested by Sean Perry (Closes: #70686).
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 27 Sep 2000 14:05:12 +0200
+
+base-files (2.2.1) unstable; urgency=low
+
+  * Release for woody (debian_version, issue and issue.net).
+  * /etc/motd now refers to /usr/share/doc/*/copyright.
+  * Removed /usr/doc/copyright and /usr/man.
+
+ -- Santiago Vila <sanvila@debian.org>  Thu, 20 Jul 2000 13:20:17 +0200
+
 base-files (2.2.0) frozen unstable; urgency=high
 
   * The recipe in README.base does not work properly because dpkg

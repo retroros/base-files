@@ -1,7 +1,7 @@
+/etc/debian_version
 /etc/host.conf
+/etc/inputrc
 /etc/issue
 /etc/issue.net
-/etc/motd
 /etc/nsswitch.conf
 /etc/profile
-/etc/inputrc

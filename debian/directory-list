@@ -14,12 +14,10 @@ tmp
 usr
 usr/bin
 usr/doc
-usr/doc/copyright
 usr/games
 usr/include
 usr/info
 usr/lib
-usr/man
 usr/sbin
 usr/share
 usr/share/common-licenses
@@ -33,11 +31,10 @@ var/backups
 var/cache
 var/lib
 var/lib/dpkg
+var/lib/misc
 var/local
 var/lock
 var/log
 var/run
 var/spool
-var/state
-var/state/misc
 var/tmp

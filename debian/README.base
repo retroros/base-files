@@ -37,7 +37,7 @@ package. This has to be done with extreme care.
 
 To simplify this task (only 2. to 4., you still have to do the
 backups!) and avoid mistakes, a simple shell script `remove-base' is
-provided in the /usr/doc/base-files directory. It will modify the
+provided in the /usr/share/doc/base-files directory. It will modify the
 status file and will remove the base.* files for you.
 
 Warning: This script is provided in the hope that it will be useful

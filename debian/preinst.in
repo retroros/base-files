@@ -13,8 +13,9 @@ if dpkg --compare-versions "$2" lt-nl "2.1.6"; then
 fi
 if dpkg --compare-versions "$2" lt-nl "2.1.16"; then
   if [ -L /var/spool/mail ]; then
-    echo "Hmmm, it seems /var/spool/mail is a symlink."
-    echo "Saving state to restore it later."
     find /var/spool/mail -printf "%l\n" > /etc/base-files.mailsymlink
   fi
+fi
+if dpkg --compare-versions "$2" lt-nl "2.2.6"; then
+  echo "#VERSION#" > /etc/debian_version
 fi
