@@ -1,9 +1,8 @@
-Linux beagle 1.3.20 #7 Thu Aug 17 10:55:46 PDT 1995 i486
-Copyright (C) 1993-1996 Software in the Public Interest, and others
+Copyright (C) 1993-1997 Software in the Public Interest, and others
 
 Most of the programs included with the Debian GNU/Linux system are
 freely redistributable; the exact distribution terms for each program
-are described in the individual files in /usr/doc/copyright/.
+are described in the individual files in /usr/doc/*/copyright
 
 Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
 permitted by applicable law.

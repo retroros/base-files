@@ -6,6 +6,11 @@ fi
 if [ ! -f $ROOT/var/log/wtmp ]; then
 	echo -n>$ROOT/var/log/wtmp
 fi
+if [ ! -d $ROOT/usr/local ]; then
+	mkdir -m 755 -p $ROOT/usr/local/{bin,man,lib,include,sbin}
+	mkdir -m 755 -p $ROOT/usr/local/man/man{1,2,3,4,5,6,7,8,l,n,p}
+fi
+
 chown root.root $ROOT/var/run/utmp $ROOT/var/log/wtmp
 chmod 644 $ROOT/var/run/utmp $ROOT/var/log/wtmp
 if [ ! -d $ROOT/var/lib/dpkg ]; then
