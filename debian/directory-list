@@ -24,9 +24,10 @@ usr/include
 usr/info
 usr/lib
 usr/man
-usr/man/man8
 usr/sbin
 usr/share
+usr/share/common-licenses
+usr/share/dict
 usr/share/misc
 usr/src
 var

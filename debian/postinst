@@ -7,8 +7,15 @@ install_from_default() {
   fi
 }
 
-install_from_default /usr/share/base-files/dot.bash_profile /root/.bash_profile
-install_from_default /usr/share/base-files/dot.bashrc       /root/.bashrc
+if [ "$1" = "configure" ] && [ "$2" = "" ]; then
+  install_from_default /usr/share/base-files/dot.profile /root/.profile
+  install_from_default /usr/share/base-files/dot.bashrc  /root/.bashrc
+fi
+
+if [ ! -f /etc/adjtime ]; then
+  echo "0.000000 809290814 0.000000" > /etc/adjtime
+  chmod 644 /etc/adjtime
+fi
 
 if [ ! -f /var/run/utmp ]; then
 	echo -n>/var/run/utmp
@@ -20,8 +27,14 @@ chown root.root /var/run/utmp /var/log/wtmp
 chmod 644 /var/run/utmp /var/log/wtmp
 
 if [ ! -d /usr/local ]; then
-	mkdir -m 755 -p /usr/local
-	cd /usr/local && mkdir -m 755 -p bin man lib include sbin
+	mkdir -p /usr/local
+	chown root.staff /usr/local 2> /dev/null || true
+	chmod 2775 /usr/local 2> /dev/null || true
+	for d in share bin man lib include sbin; do
+		cd /usr/local && mkdir -p $d
+		chown root.staff /usr/local/$d 2> /dev/null || true
+		chmod 2775 /usr/local/$d 2> /dev/null || true
+	done
 fi
 
 if [ ! -d /var/lib/dpkg ]; then

@@ -1,3 +1,43 @@
+base-files (2.1.0) frozen unstable; urgency=medium
+
+  * Updated copyright date in /etc/motd (Bug #32646).
+
+ -- Santiago Vila <sanvila@ctv.es>  Mon,  1 Feb 1999 13:40:07 +0100
+
+base-files (2.1) frozen unstable; urgency=low
+
+  * debian_version, issue and issue.net: `slink' replaced by `2.1'.
+  * Added /usr/share/dict, since there are already some packages
+    using it.
+
+ -- Santiago Vila <sanvila@ctv.es>  Sun, 20 Dec 1998 17:40:56 +0100
+
+base-files (2.0.3) unstable; urgency=low
+
+  * Moved common licenses to /usr/share/common-licenses.
+  * Default dotfiles for root are now installed only the first time.
+  * /usr/local and subdirectories are now created mode 2775
+    and root.staff, according to policy.
+  * Added /usr/local/share.
+
+ -- Santiago Vila <sanvila@ctv.es>  Mon, 26 Oct 1998 19:05:04 +0100
+
+base-files (2.0.2) unstable; urgency=low
+
+  * If it does not exist, now a default /root/.profile file is installed,
+    not a /root/.bash_profile file, for slightly better POSIX compliance.
+
+ -- Santiago Vila <sanvila@ctv.es>  Wed, 14 Oct 1998 18:29:52 +0200
+
+base-files (2.0.1) unstable; urgency=low
+
+  * Added (commented out) some more alias for root's default .bashrc.
+  * issue, issue.net and debian_version: updated for slink (Bug #26325).
+  * Changed the way /etc/adjtime is handled (Bug #23255).
+  * Removed usr/man/man8 from directory-list.
+
+ -- Santiago Vila <sanvila@ctv.es>  Sun,  6 Sep 1998 16:58:50 +0200
+
 base-files (2.0) frozen unstable; urgency=medium
 
   * Removed the "frozen" word from /etc/debian_version.

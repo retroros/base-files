@@ -2,7 +2,7 @@ Source: base-files
 Section: base
 Priority: required
 Maintainer: Santiago Vila <sanvila@ctv.es>
-Standards-Version: 2.4.0.0
+Standards-Version: 2.5.0
 
 Package: base-files
 Provides: base
