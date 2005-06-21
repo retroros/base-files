@@ -1,3 +1,10 @@
+base-files (3.1.5) unstable; urgency=medium
+
+  * Updated GPL-2 and LGPL-2.1 from ftp://ftp.gnu.org/gnu/Licenses again.
+    There should be no references to the old address anymore (Bug #312586).
+
+ -- Santiago Vila <sanvila@debian.org>  Wed, 22 Jun 2005 00:36:32 +0200
+
 base-files (3.1.4) unstable; urgency=medium
 
   * Updated GPL-2 and LGPL-2.1 from ftp://ftp.gnu.org/gnu/Licenses,
