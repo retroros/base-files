@@ -1,3 +1,10 @@
+base-files (3.1.6) unstable; urgency=low
+
+  * Removed /usr/doc and /usr/info.
+  * Modified postinst to create /usr/share/info/dir, not /usr/info/dir.
+
+ -- Santiago Vila <sanvila@debian.org>  Tue, 12 Jul 2005 17:29:48 +0200
+
 base-files (3.1.5) unstable; urgency=medium
 
   * Updated GPL-2 and LGPL-2.1 from ftp://ftp.gnu.org/gnu/Licenses again.
