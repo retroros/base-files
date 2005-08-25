@@ -1,3 +1,9 @@
+base-files (3.1.7) unstable; urgency=medium
+
+  * Removed trailing spaces from default inputrc (Closes: #325007).
+
+ -- Santiago Vila <sanvila@debian.org>  Thu, 25 Aug 2005 20:16:08 +0200
+
 base-files (3.1.6) unstable; urgency=low
 
   * Removed /usr/doc and /usr/info.

@@ -17,8 +17,8 @@ set output-meta on
 
 # see /usr/share/doc/bash/inputrc.arrows for other codes of arrow keys
 
-# do not bell on tab-completion 
-# set bell-style none 
+# do not bell on tab-completion
+# set bell-style none
 
 # some defaults / modifications for the emacs mode
 $if mode=emacs
@@ -31,7 +31,7 @@ $if mode=emacs
 # "\e[3~": delete-char
 # "\e[2~": quoted-insert
 
-# mappings for "page up" and "page down" to step to the beginning/end 
+# mappings for "page up" and "page down" to step to the beginning/end
 # of the history
 # "\e[5~": beginning-of-history
 # "\e[6~": end-of-history
