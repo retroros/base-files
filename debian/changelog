@@ -1,3 +1,13 @@
+base-files (3.1.8) unstable; urgency=low
+
+  * Added mdns to hosts line in default /etc/nsswitch.conf to support
+    mDNS when available (Closes: #324954). Suggested by Joey Hess.
+  * Dropped %h from issue.net, as it's not supported by all telnetd
+    daemons and it's not even supported by ssh (Closes: #329682).
+    Thanks to Dave Love for the report.
+
+ -- Santiago Vila <sanvila@debian.org>  Thu, 29 Sep 2005 19:40:08 +0200
+
 base-files (3.1.7) unstable; urgency=medium
 
   * Removed trailing spaces from default inputrc (Closes: #325007).
