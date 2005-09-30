@@ -1,5 +1,5 @@
 Source: base-files
-Section: base
+Section: admin
 Priority: required
 Maintainer: Santiago Vila <sanvila@debian.org>
 Standards-Version: 3.6.2

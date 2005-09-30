@@ -1,3 +1,10 @@
+base-files (3.1.9) unstable; urgency=low
+
+  * The file /etc/inputrc is now handled by readline-common.
+  * Changed to section admin to match override file.
+
+ -- Santiago Vila <sanvila@debian.org>  Fri, 30 Sep 2005 18:51:54 +0200
+
 base-files (3.1.8) unstable; urgency=low
 
   * Added mdns to hosts line in default /etc/nsswitch.conf to support
