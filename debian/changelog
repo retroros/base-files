@@ -1,3 +1,11 @@
+base-files (3.1.10) unstable; urgency=medium
+
+  * Removed mdns item from hosts line in default /etc/nsswitch.conf, since
+    it does not make everybody happy (Bugs #348578, #348580 and #351990).
+  * Updated default /etc/adjtime to current year.
+
+ -- Santiago Vila <sanvila@debian.org>  Thu,  9 Feb 2006 18:41:22 +0100
+
 base-files (3.1.9) unstable; urgency=low
 
   * The file /etc/inputrc is now handled by readline-common.
