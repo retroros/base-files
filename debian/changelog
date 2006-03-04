@@ -1,3 +1,10 @@
+base-files (3.1.11) unstable; urgency=low
+
+  * The file /etc/nsswitch.conf is now created by postinst in the first
+    install (made by debootstrap), and it's no longer a conffile.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat,  4 Mar 2006 13:26:14 +0100
+
 base-files (3.1.10) unstable; urgency=medium
 
   * Removed mdns item from hosts line in default /etc/nsswitch.conf, since
