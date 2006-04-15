@@ -1,3 +1,10 @@
+base-files (3.1.12) unstable; urgency=low
+
+  * Changed default /usr/share/info/dir so that it does not refer to
+    documentation not available in etch/main (Closes: #362597).
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 15 Apr 2006 18:41:36 +0200
+
 base-files (3.1.11) unstable; urgency=low
 
   * The file /etc/nsswitch.conf is now created by postinst in the first

@@ -77,8 +77,8 @@ preserve_directory cdrom
 preserve_directory initrd
 
 if [ ! -f /etc/adjtime ]; then
-  echo "0.000000 1141000000 0.000000" > /etc/adjtime
-  echo "1141000000" >> /etc/adjtime
+  echo "0.000000 1145000000 0.000000" > /etc/adjtime
+  echo "1145000000" >> /etc/adjtime
   echo "UTC" >> /etc/adjtime
   chmod 644 /etc/adjtime
 fi
