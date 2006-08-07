@@ -1,3 +1,10 @@
+base-files (3.1.14) unstable; urgency=low
+
+  * Removed (obsolete) order line from default host.conf (Closes: #354115).
+  * Updated GPL-2 from ftp://ftp.gnu.org/gnu/Licenses (Closes: #380067).
+
+ -- Santiago Vila <sanvila@debian.org>  Mon,  7 Aug 2006 19:21:54 +0200
+
 base-files (3.1.13) unstable; urgency=low
 
   * Updated LGPL-2 from ftp://ftp.gnu.org/gnu/Licenses (Closes: #332390).
