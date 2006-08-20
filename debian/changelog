@@ -1,3 +1,13 @@
+base-files (3.1.15) unstable; urgency=low
+
+  * Added /usr/local/etc, required by FHS (Closes: #383493).
+    [ As usual, please note that this will only affect new installs ].
+    This directory is also allowed to be a symlink to /etc/local, but that's
+    a decision to be made by the end user after installing the system.
+  * Standards-Version: 3.7.2.
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 20 Aug 2006 12:44:00 +0200
+
 base-files (3.1.14) unstable; urgency=low
 
   * Removed (obsolete) order line from default host.conf (Closes: #354115).
