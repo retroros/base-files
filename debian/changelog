@@ -1,3 +1,11 @@
+base-files (4) unstable; urgency=low
+
+  * Changed issue, issue.net and debian_version to read "4.0".
+  * Changed PATHs in default /etc/profile to not contain /usr/bin/X11,
+    as this is no longer needed by the X packages in etch (Closes: #388586).
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 28 Oct 2006 15:44:00 +0200
+
 base-files (3.1.16) unstable; urgency=low
 
   * Changed comment in default /etc/nsswitch.conf so that it refers to
