@@ -1,3 +1,10 @@
+base-files (4.0) unstable; urgency=low
+
+  * Changed issue, issue.net and debian_version to read "lenny/sid".
+  * Changed FAQ accordingly.
+
+ -- Santiago Vila <sanvila@debian.org>  Tue,  3 Apr 2007 11:45:30 +0200
+
 base-files (4) unstable; urgency=low
 
   * Changed issue, issue.net and debian_version to read "4.0".
