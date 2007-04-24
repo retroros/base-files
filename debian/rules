@@ -14,18 +14,15 @@ endif
 VERSION = $(shell cat etc/debian_version)
 
 build:
-	$(checkdir)
 	cd debian && sed -e "s&#VERSION#&$(VERSION)&" preinst.in > preinst
 	touch build
 
 clean:
-	$(checkdir)
 	rm -f build debian/preinst
 	rm -f `find . -name "*~"`
 	rm -rf debian/tmp debian/files* core debian/substvars
 
-binary-arch: checkroot build
-	$(checkdir)
+binary-arch: build
 	rm -rf debian/tmp
 	install -d debian/tmp/DEBIAN $(docdir)
 	cd debian/tmp && install -d usr/share/$(package)
@@ -39,6 +36,7 @@ binary-arch: checkroot build
 	cd debian/tmp && install -d `cat ../directory-list`
 	install -p -m 644 share/* debian/tmp/usr/share/base-files
 	install -p -m 644 licenses/* debian/tmp/usr/share/common-licenses
+	ln -s GFDL-1.2 debian/tmp/usr/share/common-licenses/GFDL
 	ln -s LGPL-2.1 debian/tmp/usr/share/common-licenses/LGPL
 	ln -s GPL-2    debian/tmp/usr/share/common-licenses/GPL
 	install -p -m 644 etc/* debian/tmp/etc
@@ -64,17 +62,8 @@ endif
 	dpkg-gencontrol -isp
 	dpkg --build debian/tmp ..
 
-binary-indep: checkroot build
-	$(checkdir)
-
-define checkdir
-	test -f debian/rules
-endef
+binary-indep: build
 
 binary: binary-indep binary-arch
 
-checkroot:
-	$(checkdir)
-	test root = "`whoami`"
-
-.PHONY: binary binary-arch binary-indep clean checkroot
+.PHONY: binary binary-arch binary-indep clean

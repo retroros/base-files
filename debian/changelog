@@ -1,3 +1,10 @@
+base-files (4.0.0) unstable; urgency=low
+
+  * Added GFDL-1.2 from ftp://ftp.gnu.org/gnu/Licenses/COPYING.DOC-1.2
+    to common-licenses, following policy (Closes: #420599).
+
+ -- Santiago Vila <sanvila@debian.org>  Tue, 24 Apr 2007 09:39:36 +0200
+
 base-files (4.0) unstable; urgency=low
 
   * Changed issue, issue.net and debian_version to read "lenny/sid".
