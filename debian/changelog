@@ -1,3 +1,21 @@
+base-files (4.0.1~bpo40+1) etch-backports; urgency=low
+
+  * Backport for etch, so that backported packages under GPLv3
+    may Depend: base-files (>= 4.0.1~bpo40+1).
+  * Changed issue, issue.net and debian_version back to 4.0.
+
+ -- Santiago Vila <sanvila@debian.org>  Fri,  5 Oct 2007 18:04:24 +0200
+
+base-files (4.0.1) unstable; urgency=low
+
+  * Added GPL-3 and LGPL-3 to common-licenses, as they are expected to
+    become common licenses. Closes: #431176. Please note that GPL and LGPL
+    will now point to GPL-3 and LGPL-3, as they are the most recent ones.
+    Packages under GPLv2 without "or any later version" must definitely
+    refer to the versioned file, not to the GPL symlink anymore.
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 19 Aug 2007 19:15:30 +0200
+
 base-files (4.0.0) unstable; urgency=low
 
   * Added GFDL-1.2 from ftp://ftp.gnu.org/gnu/Licenses/COPYING.DOC-1.2
