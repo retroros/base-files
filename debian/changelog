@@ -1,3 +1,10 @@
+base-files (4.0.2) unstable; urgency=low
+
+  * Changed default /root/.profile so that it sources /root/.bashrc only
+    if the shell is bash. Closes: #364326.
+
+ -- Santiago Vila <sanvila@debian.org>  Mon, 19 Nov 2007 19:04:10 +0100
+
 base-files (4.0.1) unstable; urgency=low
 
   * Added GPL-3 and LGPL-3 to common-licenses, as they are expected to

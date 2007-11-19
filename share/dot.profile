@@ -1,7 +1,9 @@
 # ~/.profile: executed by Bourne-compatible login shells.
 
-if [ -f ~/.bashrc ]; then
-  . ~/.bashrc
+if [ "$BASH" ]; then
+  if [ -f ~/.bashrc ]; then
+    . ~/.bashrc
+  fi
 fi
 
 mesg n
