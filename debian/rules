@@ -53,6 +53,8 @@ endif
 	sed -e "s&#OSNAME#&$(OSNAME)&g" etc/issue.net \
 		> debian/tmp/etc/issue.net
 	gzip -9 $(docdir)/changelog
+	cd debian/tmp && \
+		md5sum `find usr -type f` > DEBIAN/md5sums
 	chown -R root:root debian/tmp
 	cd debian/tmp && chown root:src     usr/src
 	cd debian/tmp && chown root:staff   var/local
