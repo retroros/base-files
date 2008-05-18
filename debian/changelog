@@ -1,3 +1,11 @@
+base-files (4.0.4) unstable; urgency=low
+
+  * Added Apache-2.0 to common-licenses. Closes: #471736.
+    Retrieved from http://www.apache.org/licenses/LICENSE-2.0.txt.
+  * Fixed typo in README.base. Closes: #475201.
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 18 May 2008 16:26:00 +0200
+
 base-files (4.0.3) unstable; urgency=low
 
   * Added md5sums. Closes: #464479.
