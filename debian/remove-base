@@ -1,6 +1,6 @@
 #!/bin/sh
 set -e
-rm -f /var/lib/dpkg/info/base.*
+rm -f /var/lib/dpkg/base.*
 cd /var/lib/dpkg
 if grep -q "^Package: base$" status; then
 cp status status.bak
