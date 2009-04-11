@@ -1,3 +1,12 @@
+base-files (5lenny2) stable; urgency=low
+
+  * Fixed typo in /usr/share/doc/base-files/remove-base so that
+    it actually does what it is supposed to do. Closes: #519719.
+    This code will be removed in squeeze, but hopefully, it will
+    be part of some future lenny point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 11 Apr 2009 14:30:50 +0200
+
 base-files (5lenny1) stable; urgency=low
 
   * Non-maintainer upload by the Stable Release Team.
