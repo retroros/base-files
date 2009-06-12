@@ -1,3 +1,9 @@
+base-files (5lenny3) stable; urgency=low
+
+  * Bump the version in debian_version to "5.0.2".
+
+ -- Santiago Vila <sanvila@debian.org>  Fri, 12 Jun 2009 11:31:32 +0200
+
 base-files (5lenny2) stable; urgency=low
 
   * Fixed typo in /usr/share/doc/base-files/remove-base so that
