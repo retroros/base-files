@@ -1,3 +1,9 @@
+base-files (5lenny4) stable; urgency=low
+
+  * Bump version in /etc/debian_version to "5.0.3".
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 30 Aug 2009 22:00:54 +0200
+
 base-files (5lenny3) stable; urgency=low
 
   * Bump the version in debian_version to "5.0.2".
