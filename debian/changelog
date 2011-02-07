@@ -1,62 +1,8 @@
-base-files (6.0squeeze10) oldstable; urgency=low
+base-files (6.1) unstable; urgency=medium
 
-  * Changed /etc/debian_version to 6.0.10, for Debian 6.0.10 point release.
+  * Changed issue, issue.net and debian_version to read "wheezy/sid".
 
- -- Santiago Vila <sanvila@debian.org>  Wed, 11 Jun 2014 23:03:46 +0200
-
-base-files (6.0squeeze9) oldstable; urgency=low
-
-  * Changed /etc/debian_version to 6.0.9, for Debian 6.0.9 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Tue, 28 Jan 2014 11:46:34 +0100
-
-base-files (6.0squeeze8) oldstable; urgency=low
-
-  * Changed /etc/debian_version to 6.0.8, for Debian 6.0.8 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Mon, 23 Sep 2013 00:26:36 +0200
-
-base-files (6.0squeeze7) stable; urgency=low
-
-  * Changed /etc/debian_version to 6.0.7, for Debian 6.0.7 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Thu, 14 Feb 2013 11:14:00 +0100
-
-base-files (6.0squeeze6) stable; urgency=low
-
-  * Changed /etc/debian_version to 6.0.6, for Debian 6.0.6 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Fri, 21 Sep 2012 22:51:06 +0200
-
-base-files (6.0squeeze5) stable; urgency=low
-
-  * Changed /etc/debian_version to 6.0.5, for Debian 6.0.5 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Tue, 01 May 2012 13:10:42 +0200
-
-base-files (6.0squeeze4) stable; urgency=low
-
-  * Changed /etc/debian_version to 6.0.4, for Debian 6.0.4 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Thu, 12 Jan 2012 19:42:24 +0100
-
-base-files (6.0squeeze3) stable; urgency=low
-
-  * Changed /etc/debian_version to 6.0.3, for Debian 6.0.3 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Thu, 08 Sep 2011 12:28:34 +0200
-
-base-files (6.0squeeze2) stable; urgency=low
-
-  * Changed /etc/debian_version to 6.0.2, for Debian 6.0.2 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Sat, 28 May 2011 14:04:08 +0200
-
-base-files (6.0squeeze1) stable; urgency=low
-
-  * Changed /etc/debian_version to 6.0.1, for Debian 6.0.1 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Sat, 12 Mar 2011 14:05:20 +0100
+ -- Santiago Vila <sanvila@debian.org>  Mon, 07 Feb 2011 19:24:00 +0100
 
 base-files (6.0) unstable; urgency=low
 
