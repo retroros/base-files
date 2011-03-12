@@ -1,3 +1,9 @@
+base-files (6.0squeeze1) stable; urgency=low
+
+  * Changed /etc/debian_version to 6.0.1, for Debian 6.0.1 point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Sat, 12 Mar 2011 14:05:20 +0100
+
 base-files (6.0) unstable; urgency=low
 
   * Changed issue, issue.net and debian_version to read "6.0".
