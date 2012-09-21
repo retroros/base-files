@@ -1,3 +1,9 @@
+base-files (6.0squeeze6) stable; urgency=low
+
+  * Changed /etc/debian_version to 6.0.6, for Debian 6.0.6 point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Fri, 21 Sep 2012 22:51:06 +0200
+
 base-files (6.0squeeze5) stable; urgency=low
 
   * Changed /etc/debian_version to 6.0.5, for Debian 6.0.5 point release.
