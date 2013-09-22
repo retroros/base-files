@@ -1,3 +1,9 @@
+base-files (7.1wheezy2) stable; urgency=low
+
+  * Changed /etc/debian_version to 7.2, for Debian 7.2 point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Mon, 23 Sep 2013 00:28:46 +0200
+
 base-files (7.1wheezy1) stable; urgency=low
 
   * Changed /etc/debian_version to 7.1, for Debian 7.1 point release.
