@@ -1,3 +1,9 @@
+base-files (6.0squeeze9) oldstable; urgency=low
+
+  * Changed /etc/debian_version to 6.0.9, for Debian 6.0.9 point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Tue, 28 Jan 2014 11:46:34 +0100
+
 base-files (6.0squeeze8) oldstable; urgency=low
 
   * Changed /etc/debian_version to 6.0.8, for Debian 6.0.8 point release.
