@@ -1,3 +1,10 @@
+base-files (7.1wheezy9) oldstable; urgency=low
+
+  * Changed /etc/debian_version to 7.9, for Debian 7.9 point release.
+  * Distribution is now "oldstable" because this is for wheezy.
+
+ -- Santiago Vila <sanvila@debian.org>  Mon, 04 May 2015 15:17:48 +0200
+
 base-files (7.1wheezy8) stable; urgency=low
 
   * Changed /etc/debian_version to 7.8, for Debian 7.8 point release.
