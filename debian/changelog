@@ -1,3 +1,9 @@
+base-files (7.1wheezy10) oldstable; urgency=low
+
+  * Changed /etc/debian_version to 7.10, for Debian 7.10 point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Mon, 14 Mar 2016 00:42:24 +0100
+
 base-files (7.1wheezy9) oldstable; urgency=low
 
   * Changed /etc/debian_version to 7.9, for Debian 7.9 point release.
