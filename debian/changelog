@@ -1,83 +1,10 @@
-base-files (9.9+deb9u13) stretch; urgency=medium
+base-files (10) unstable; urgency=medium
 
-  * Change /etc/debian_version to 9.13, for Debian 9.13 point release.
+  * Change issue, issue.net, debian_version and os-release to read
+    "buster/sid", and drop VERSION and VERSION_ID from os-release.
+  * Fix typo in changelog for version 9.
 
- -- Santiago Vila <sanvila@debian.org>  Fri, 10 Jul 2020 23:05:00 +0200
-
-base-files (9.9+deb9u12) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.12, for Debian 9.12 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Sat, 01 Feb 2020 18:09:04 +0100
-
-base-files (9.9+deb9u11) stretch; urgency=emergency
-
-  * Non-maintainer upload.
-  * Change /etc/debian_version to 9.11, for Debian 9.11 point release.
-
- -- Julien Cristau <jcristau@debian.org>  Sun, 08 Sep 2019 12:51:39 +0200
-
-base-files (9.9+deb9u10) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.10, for Debian 9.10 point release.
-  * Add VERSION_CODENAME to os-release. Closes: #829245. Please note
-    that this is only for stable releases.
-
- -- Santiago Vila <sanvila@debian.org>  Fri, 30 Aug 2019 14:27:24 +0200
-
-base-files (9.9+deb9u9) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.9, for Debian 9.9 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Thu, 28 Mar 2019 10:12:44 +0100
-
-base-files (9.9+deb9u8) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.8, for Debian 9.8 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Sun, 03 Feb 2019 14:01:06 +0100
-
-base-files (9.9+deb9u7) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.7, for Debian 9.7 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Tue, 22 Jan 2019 14:47:28 +0100
-
-base-files (9.9+deb9u6) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.6, for Debian 9.6 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Sat, 20 Oct 2018 12:40:06 +0200
-
-base-files (9.9+deb9u5) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.5, for Debian 9.5 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Tue, 26 Jun 2018 14:03:08 +0200
-
-base-files (9.9+deb9u4) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.4, for Debian 9.4 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Sat, 24 Feb 2018 00:23:00 +0100
-
-base-files (9.9+deb9u3) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.3, for Debian 9.3 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Sun, 19 Nov 2017 16:25:10 +0100
-
-base-files (9.9+deb9u2) stretch; urgency=medium
-
-  * Change /etc/debian_version to 9.2, for Debian 9.2 point release.
-
- -- Adam D. Barratt <adam@adam-barratt.org.uk>  Sat, 07 Oct 2017 13:17:53 +0100
-
-base-files (9.9+deb9u1) stable; urgency=low
-
-  * Change /etc/debian_version to 9.1, for Debian 9.1 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Thu, 13 Jul 2017 15:04:04 +0200
+ -- Santiago Vila <sanvila@debian.org>  Mon, 26 Jun 2017 00:19:42 +0200
 
 base-files (9.9) unstable; urgency=medium
 
@@ -174,7 +101,7 @@ base-files (9) unstable; urgency=medium
 
   * Changed issue, issue.net, debian_version and os-release to read
     "stretch/sid", and dropped VERSION and VERSION_ID from os-release.
-  * Changed HOME_URL and SUPPORT_URL is os-release from http to https,
+  * Changed HOME_URL and SUPPORT_URL in os-release from http to https,
     as those are the preferred URLs now.
 
  -- Santiago Vila <sanvila@debian.org>  Thu, 30 Apr 2015 12:00:50 +0200
