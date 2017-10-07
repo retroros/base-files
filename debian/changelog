@@ -1,3 +1,9 @@
+base-files (9.9+deb9u2) stretch; urgency=medium
+
+  * Change /etc/debian_version to 9.2, for Debian 9.2 point release.
+
+ -- Adam D. Barratt <adam@adam-barratt.org.uk>  Sat, 07 Oct 2017 13:17:53 +0100
+
 base-files (9.9+deb9u1) stable; urgency=low
 
   * Change /etc/debian_version to 9.1, for Debian 9.1 point release.
