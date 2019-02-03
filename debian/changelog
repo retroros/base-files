@@ -1,3 +1,9 @@
+base-files (9.9+deb9u8) stretch; urgency=medium
+
+  * Change /etc/debian_version to 9.8, for Debian 9.8 point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 03 Feb 2019 14:01:06 +0100
+
 base-files (9.9+deb9u7) stretch; urgency=medium
 
   * Change /etc/debian_version to 9.7, for Debian 9.7 point release.
