@@ -1,3 +1,10 @@
+base-files (9.9+deb9u11) stretch; urgency=emergency
+
+  * Non-maintainer upload.
+  * Change /etc/debian_version to 9.11, for Debian 9.11 point release.
+
+ -- Julien Cristau <jcristau@debian.org>  Sun, 08 Sep 2019 12:51:39 +0200
+
 base-files (9.9+deb9u10) stretch; urgency=medium
 
   * Change /etc/debian_version to 9.10, for Debian 9.10 point release.
