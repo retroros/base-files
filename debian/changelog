@@ -1,3 +1,9 @@
+base-files (10.3+deb10u5) buster; urgency=medium
+
+  * Change /etc/debian_version to 10.5, for Debian 10.5 point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Fri, 10 Jul 2020 23:04:00 +0200
+
 base-files (10.3+deb10u4) buster; urgency=medium
 
   * Change /etc/debian_version to 10.4, for Debian 10.4 point release.
