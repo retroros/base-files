@@ -1,14 +1,14 @@
-base-files (11.1+deb11u2) bullseye; urgency=medium
+base-files (12) unstable; urgency=medium
 
-  * Change /etc/debian_version to 11.2, for Debian 11.2 point release.
+  * Do not create /var/run/utmp in postinst, as /var/run is
+    ephemeral and it does not make sense. Closes: #989725.
+  * Do not create /var/lib/dpkg/status if missing anymore,
+    as dpkg already does that. Closes: #989726.
+  * Change issue, issue.net, debian_version and os-release to read
+    "bookworm/sid". Closes: #992369.
+  * Drop VERSION, VERSION_ID and CODENAME from os-release.
 
- -- Santiago Vila <sanvila@debian.org>  Sat, 11 Dec 2021 18:25:00 +0100
-
-base-files (11.1+deb11u1) bullseye; urgency=medium
-
-  * Change /etc/debian_version to 11.1, for Debian 11.1 point release.
-
- -- Santiago Vila <sanvila@debian.org>  Sun, 03 Oct 2021 11:15:00 +0200
+ -- Santiago Vila <sanvila@debian.org>  Sun, 22 Aug 2021 19:00:00 +0200
 
 base-files (11.1) unstable; urgency=medium
 
