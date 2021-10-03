@@ -1,3 +1,9 @@
+base-files (11.1+deb11u1) bullseye; urgency=medium
+
+  * Change /etc/debian_version to 11.1, for Debian 11.1 point release.
+
+ -- Santiago Vila <sanvila@debian.org>  Sun, 03 Oct 2021 11:15:00 +0200
+
 base-files (11.1) unstable; urgency=medium
 
   * Use https where appropriate, namely, origins/debian (currently used)
