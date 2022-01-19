@@ -5,8 +5,8 @@ ensure_file_owner_mode() {
   if [ ! -f "$DPKG_ROOT$1" ]; then
     : > "$DPKG_ROOT$1"
   fi
-  chown "$2" "$1"
-  chmod "$3" "$1"
+  chown "$2" "$DPKG_ROOT$1"
+  chmod "$3" "$DPKG_ROOT$1"
 }
 
 install_local_dir() {
@@ -14,8 +14,8 @@ install_local_dir() {
     mkdir -p "$DPKG_ROOT$1"
   fi
   if [ -f "$DPKG_ROOT/etc/staff-group-for-usr-local" ]; then
-    chown root:staff "$1" 2>/dev/null || true
-    chmod 2775 "$1" 2> /dev/null || true
+    chown root:staff "$DPKG_ROOT$1" 2>/dev/null || true
+    chmod 2775 "$DPKG_ROOT$1" 2> /dev/null || true
   fi
 }
 
@@ -28,8 +28,8 @@ install_from_default() {
 install_directory() {
   if [ ! -d "$DPKG_ROOT/$1" ]; then
     mkdir "$DPKG_ROOT/$1"
-    chown "root:$3" "/$1"
-    chmod "$2" "/$1"
+    chown "root:$3" "$DPKG_ROOT/$1"
+    chmod "$2" "$DPKG_ROOT/$1"
   fi
 }
 
@@ -42,7 +42,7 @@ migrate_directory() {
 
 update_to_current_default() {
   if [ -f "$2" ]; then
-    md5=`md5sum "$2" | cut -f 1 -d " "`
+    md5=$(md5sum "$2" | cut -f 1 -d " ")
     if grep -q "$md5" "/usr/share/base-files/$1.md5sums"; then
       if ! cmp -s "/usr/share/base-files/$1" "$2"; then
         cp -p "/usr/share/base-files/$1" "$2"
@@ -96,7 +96,7 @@ fi
 
 if [ -d "$DPKG_ROOT/usr/share/info" ] && [ ! -f "$DPKG_ROOT/usr/info/dir" ] && [ ! -f "$DPKG_ROOT/usr/share/info/dir" ]; then
   install_from_default info.dir /usr/share/info/dir
-  chmod 644 /usr/share/info/dir
+  chmod 644 $DPKG_ROOT/usr/share/info/dir
 fi
 
 if [ "$1" = "configure" ] && [ "$2" != "" ]; then
