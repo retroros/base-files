@@ -1,0 +1,6 @@
+/etc/adjtime
+/etc/host.conf
+/etc/issue
+/etc/motd
+/root/.bash_profile
+/root/.bashrc

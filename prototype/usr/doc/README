@@ -1,0 +1,12 @@
+This directory contains documentation related to Debian GNU/Linux.
+Most of the documentation is deposited here by the packages you
+install, either directly in /usr/doc of in subdirectories thereof.
+In general, there is little or no organization and structure here.
+
+However, the following directories are defined to contain specific
+contents:
+
+ copyright     The copyright and conditions of modification
+               and redistribution for each included package.
+
+ examples      Example uses of packages (configuration, etc.).

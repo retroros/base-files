@@ -1,0 +1,33 @@
+base-files (1.2.0-4) unstable; urgency=low
+
+  * Symlink /var/run/wtmp -> /var/log/wtmp. Create utmp and wtmp if they
+    don't exist, but don't clobber them if they do exist.
+
+ -- Bruce Perens <bruce@beagle.pixar.com>  Sun, 1 Dec 1996 10:48:41 -0800
+
+base-files (1.2.0-3) unstable; urgency=low
+
+  * Wrong modes on /tmp. Set explicit umask 0 before copying files.
+
+ -- Bruce Perens <bruce@beagle.pixar.com>  Tue, 26 Nov 1996 13:07:05 -0800
+
+base-files (1.2.0-2) unstable; urgency=low
+
+  * Don't clobber utmp and wtmp. Take spurious "Inc." off of SPI name,
+    California corporations aren't required to say "Inc." at the end of
+    their names.
+
+ -- Bruce Perens <bruce@beagle.pixar.com>  Sat, 23 Nov 1996 12:16:28 -0800
+
+base-files (1.2.0-1) unstable; urgency=low
+
+  * Initial Release.
+  * Removed devices, passwd, and group. Devices are made by the C MAKEDEV at
+    run-time. /etc/MAKEDEV is installed by the "makedev" package.
+    /etc/passwd and /etc/group are installed by the "base-passwd" package.
+
+ -- Bruce Perens <bruce@beagle.pixar.com>  Thu, 14 Nov 1996 21:02:09 -0800
+
+Local variables:
+mode: debian-changelog
+End:
